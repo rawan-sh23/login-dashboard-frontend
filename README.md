@@ -1,37 +1,37 @@
 # Madar Tech | مدار تك
 
-منصة تعليمية وتدريبية متكاملة، تم تطويرها لربط المعرفة بالتطبيق العملي. تتميز المنصة بواجهة مستخدم حديثة، بالإضافة إلى نظام إدارة محتوى متقدم (Dashboard) يعتمد على قاعدة بيانات حقيقية وإدارة صلاحيات المستخدمين.
+An integrated educational and training platform designed to bridge the gap between knowledge and practical application. The platform features a modern user interface, along with an advanced Content Management System (Dashboard) powered by a real database and user role management.
 
-## المميزات الرئيسية
+## Main Features
 
-### الموقع الرئيسي (Landing Page)
-- تصميم متجاوب (Responsive): متوافق مع جميع الشاشات، مع قائمة تنقل مخصصة للموبايل.
-- تغذية بصرية (Animations): حركات دخول ناعمة (Fade-in-up) وتأثيرات تفاعلية على الأزرار والبطاقات.
-- دعم اللغتين: التبديل بين العربية (RTL) والإنجليزية (LTR) مع تغيير الخطوط والاتجاه تلقائياً.
-- السمات (Themes): دعم الوضع الليلي والنهاري (Dark/Light Mode).
+### Main Website (Landing Page)
+- **Responsive Design:** Compatible with all screen sizes, featuring a custom mobile navigation menu.
+- **Visual Animations:** Smooth entrance animations (Fade-in-up) and interactive hover effects on buttons and cards.
+- **Bilingual Support:** Toggle between Arabic (RTL) and English (LTR) with automatic font and direction changes.
+- **Themes:** Support for Dark/Light mode.
 
-### لوحة التحكم (Admin Dashboard)
-- نظام مصادقة (Authentication): صفحة تسجيل دخول آمنة (Login) لحماية لوحة التحكم.
-- إدارة الصلاحيات (Role-Based Access): النظام يدعم أدواراً مختلفة للمستخدمين، مثل:
-  - مدير الموقع (Admin): يمتلك كافة الصلاحيات للتحكم في المحتوى، المستخدمين، والإعدادات.
-  - محرر الموقع (Editor): يمتلك صلاحيات محددة لتعديل النصوص وإضافة/حذف الخدمات والبرامج فقط.
-- قاعدة بيانات (Database): يتم حفظ التعديلات، المستخدمين، والمحتوى ديناميكياً (بدلاً من التخزين المحلي فقط).
+### Admin Dashboard
+- **Authentication:** Secure login page to protect the dashboard.
+- **Role-Based Access Control:** The system supports different user roles, such as:
+  - **Admin:** Has full privileges to control content, users, and settings.
+  - **Editor:** Has specific privileges to edit texts and add/remove services and programs only.
+- **Database:** Changes, users, and content are saved dynamically (instead of relying solely on local storage).
 
-### معالجة الأخطاء (Error Handling)
-- صفحات أخطاء مخصصة: تصميم صفحات أخطاء احترافية (مثل خطأ 400 Bad Request، 404 Not Found، 500 Server Error) تتماشى مع هوية الموقع البصرية، مع توجيه المستخدم بلطف للعودة للصفحة الرئيسية أو لوحة التحكم.
+### Error Handling
+- **Custom Error Pages:** Professional error page designs (e.g., 400 Bad Request, 404 Not Found, 500 Server Error) that match the website's visual identity, gently guiding the user back to the homepage or dashboard.
 
-## التقنيات المستخدمة (Tech Stack)
-- Frontend: HTML5, CSS3, Vanilla JavaScript, Bootstrap 5.
-- Backed: PHP.
-- Database: MySQL
-- Local Server: XAMPP
-- Tools: GitHub, GitHub Copilot.
+## Tech Stack
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript, Bootstrap 5.
+- **Backend:** PHP.
+- **Database:** MySQL.
+- **Local Server:** XAMPP.
+- **Tools:** GitHub, GitHub Copilot.
 
-5. ## كيفية التشغيل محلياً (How to Run)
-1. قم بتثبيت XAMPP وتشغيل خدمتي Apache و MySQL.
-2. انسخ مجلد المشروع وضعه داخل مجلد htdocs في مسار XAMPP (مثلاً: C:\xampp\htdocs\madar-tech).
-3. افتح phpMyAdmin (عبر الرابط http://localhost/phpmyadmin).
-4. قم بإنشاء قاعدة بيانات جديدة (مثلاً باسم madar_db).
-5. قم باستيراد (Import) ملف قاعدة البيانات (ملف .sql المرفق في المشروع) لتجهيز الجداول والمستخدمين.
-6. افتح المتصفح واذهب إلى: http://localhost/madar-tech/.
-7. للدخول للداشبورد: اذهب إلى http://localhost/madar-tech/dashboard/login.php واستخدم بيانات الدخول المسجلة في قاعدة البيانات.
+## How to Run Locally
+1. Install **XAMPP** and start the **Apache** and **MySQL** services.
+2. Copy the project folder and place it inside the `htdocs` folder in your XAMPP directory (e.g., `C:\xampp\htdocs\madar-tech`).
+3. Open **phpMyAdmin** (via the link `http://localhost/phpmyadmin`).
+4. Create a new database (e.g., named `madar_db`).
+5. Import the database file (the `.sql` file attached in the project) to set up the tables and users.
+6. Open your browser and go to: `http://localhost/madar-tech/`.
+7. **To access the dashboard:** Go to `http://localhost/madar-tech/dashboard/login.php` and use the login credentials registered in the database.
